@@ -9,7 +9,7 @@ Use before any new batch of build tasks, new system, new game, monetization, sto
 - A cozy farm/market sim.
 - A phone-first physics party game (for example, carrying water without spilling).
 
-Past failures: building started before any research; a plan came out thin because the writer never read the research; research said the water was invisible, but the first fix still looked like a blue ball. This skill sits on top of `deep-research-before-task` (Standard tier guide, in the no-fake-done repo; if installed) and adds the game parts.
+Past failures: building started before any research; a plan came out thin because the writer never read the research; research said the water was invisible, but the first fix still looked like a blue ball. This skill builds on the Standard tier guide in [`deep-research-before-task`](https://github.com/arcade-kitten/no-fake-done), if installed, and adds the game parts.
 
 ## 1. Check what exists first (no repeats)
 Read the project's plan docs, design doc, monetization and policy doc, launch and metrics doc, open questions (LOCKED sections win), prior research summaries, and the project notes. List what's already known in 3-5 bullets.
@@ -35,7 +35,7 @@ A few links from DevForum, r/roblox / r/robloxgamedev, YouTube devlogs and comme
 ## 6. Visual validation (before anything is "locked")
 Any claim about how something should LOOK or FEEL gets checked against a real capture from your own build (phone shape, the tested capture method), side by side with a comp frame. Math or a spec alone is not proof. Still unchecked = mark "unverified on your screen".
 
-## 7. Output (save next to the project's research; paste the top in chat; same chat/file split as `deep-research-before-task` (if installed), and end with one clear next step; a question only for a real decision)
+## 7. Output (save next to the project's research; paste the top in chat; same chat/file split as [`deep-research-before-task`](https://github.com/arcade-kitten/no-fake-done), if installed, and end with one clear next step; a question only for a real decision)
 ```
 <Game> research - <topic> - <date> - 14 sources (5 primary, 6 player, 3 negative)
 Takeaways: 1-8, each "-> note #" and "Use in <game>: <task/step>" (or "skip")
@@ -48,7 +48,7 @@ Task changes: <new/edited build tasks, with what changes>
 Every note ends with a "Use in <game>" line pointing at a real build step, or is marked skip. Decisions the owner must make go on a question card (recommended option, max 6), with comp images for look questions, one look question at a time.
 
 ## 8. Gate
-No build task in that area starts until the research note exists and its decisions are picked or defaulted. Briefs (`agent-brief-builder`, in the agent-crew-safety repo, if installed) list the research note under Read first.
+No build task in that area starts until the research note exists and its decisions are picked or defaulted. Briefs ([`agent-brief-builder`](https://github.com/arcade-kitten/agent-crew-safety), if installed) list the research note under Read first.
 
 ## Self-check
 - [ ] Existing plan, notes and research were read; only the gaps were researched.

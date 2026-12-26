@@ -8,6 +8,17 @@ Markdown playbooks for AI agents working on Roblox games. They include a researc
 
 Who it's for: Roblox developers and small studios using Claude Code, Codex, Cursor or similar agents for design, UI and review work.
 
+## Before and after
+
+You share a Roblox Studio clip of the phone layout and ask, “Can you make harvesting feel better?”
+
+Here's one finding from the 12 checks in [`game-interactivity-checklist`](skills/game-interactivity-checklist/SKILL.md).
+
+| Review | Agent's answer |
+|---|---|
+| **Before** | “Add sparkles and a louder pop when you pick a carrot.” |
+| **After** | “At 0:03 you tap Harvest, but the carrot stays still for 0.4 seconds. **Fail (item 2).** Animate the button, lift the carrot and play the pop together within 0.1 seconds of the tap. Let players keep walking as the carrot pops out.” |
+
 ## Install
 
 One line, works across agents:
